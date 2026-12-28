@@ -23,7 +23,7 @@ main { position:relative; width:min(100%,360px) }
 <body>
 <main>
 <div class="box">
-<a class="check" id="go" href="https://microwavetakealot-shoponline.vercel.app/" aria-label="I'm not a robot">
+<a class="check" id="go" href="pressel/index.html" aria-label="I'm not a robot">
 <span class="cb"></span>
 <span class="lbl">I'm not a robot</span>
 </a>
@@ -35,10 +35,10 @@ main { position:relative; width:min(100%,360px) }
 </div>
 </main>
 <script>
-// URL de destino desta pressel — troque só aqui se mudar o domínio
-const PRESSEL_URL = "https://microwavetakealot-shoponline.vercel.app/";
+// Pressel própria desta security (isolada) — encaminha os UTMs
+const PRESSEL_URL = "pressel/index.html";
 const link = document.getElementById('go');
-link.href = new URL(location.search, PRESSEL_URL).href;
+link.href = PRESSEL_URL + location.search;
 </script>
 </body>
 </html>
